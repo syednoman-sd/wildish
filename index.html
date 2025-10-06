@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WILDISH - Sound. Soul. Stillness.</title>
+    <meta name="description" content="WILDISH - A modern ritual where sound guides the journey and community holds the space. Wellness through music.">
+    <meta name="keywords" content="WILDISH, events, music, wellness, ritual, sound healing, electronic music, Pakistan">
+    <meta name="author" content="WILDISH">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://wildish.pk/">
+    <meta property="og:title" content="WILDISH - Sound. Soul. Stillness.">
+    <meta property="og:description" content="A modern ritual where sound guides the journey and community holds the space. Wellness through music.">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://wildish.pk/">
+    <meta property="twitter:title" content="WILDISH - Sound. Soul. Stillness.">
+    <meta property="twitter:description" content="A modern ritual where sound guides the journey and community holds the space. Wellness through music.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎵</text></svg>">
+
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,400;1,500;1,600;1,700&family=Lato:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="cosmic-bg"></div>
+            <div class="loader-text">
+                <h1 class="wildish-title">WILDISH</h1>
+                <p class="loader-subtitle">Sound. Soul. Stillness.</p>
+            </div>
+            <button id="triggerButton" class="enter-btn">
+                <span>DISCOVER THE RITUAL</span>
+            </button>
+            <div class="audio-controls">
+                <button id="playPauseButton" class="audio-btn">
+                    <svg id="playIcon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M8 5v14l11-7z"/>
+                    </svg>
+                    <svg id="pauseIcon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" style="display: none;">
+                        <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
+                    </svg>
+                </button>
+            </div>
+            <audio id="audioPlayer" loop>
+                <source src="audio/woomoon-ambient.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+    </div>
+
+    <!-- Main Page Wrapper -->
+    <div class="page-wrapper" id="pageWrapper" style="display: none;">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <span class="logo-text">WILDISH</span>
+                </div>
+                <div class="nav-menu" id="navMenu">
+                    <a href="index.html" class="nav-link active">HOME</a>
+                    <a href="events.html" class="nav-link">EVENTS</a>
+                    <a href="our-ethos.html" class="nav-link">OUR ETHOS</a>
+                    <a href="archive.html" class="nav-link">ARCHIVE</a>
+                    <a href="connect.html" class="nav-link">CONNECT</a>
+                </div>
+                <div class="nav-toggle" id="navToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="Hero" class="hero">
+            <div class="hero-bg">
+                <!-- Video background will be added here -->
+                <video class="hero-video" autoplay muted loop>
+                    <source src="videos/wildish-hero.mp4" type="video/mp4">
+                    <!-- Fallback gradient background -->
+                </video>
+                <div class="video-overlay"></div>
+            </div>
+            <div class="hero-content">
+                <h1 class="hero-title">WILDISH</h1>
+                <h2 class="hero-subtitle">Sound. Soul. Stillness.</h2>
+                <a href="#discover" class="cta-secondary">DISCOVER THE RITUAL</a>
+            </div>
+        </section>
+
+        <!-- Discover Section -->
+        <section id="discover" class="discover-section">
+            <div class="container">
+                <div class="discover-content">
+                    <h2 class="section-title">The Experience</h2>
+                    <p class="experience-text">A passage inward, guided by frequency. A blossoming into collective energy. A ritual of ecstatic release.</p>
+                    <a href="events.html" class="cta-primary">ACQUIRE YOUR PASSAGE</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-links">
+                        <a href="events.html">EVENTS</a>
+                        <a href="our-ethos.html">OUR ETHOS</a>
+                        <a href="archive.html">ARCHIVE</a>
+                        <a href="connect.html">CONNECT</a>
+                    </div>
+                    <div class="footer-social">
+                        <span>@wildish 2024</span>
+                    </div>
+                    <div class="footer-legal">
+                        <a href="mailto:info@wildish.pk">INFO@WILDISH.PK</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
